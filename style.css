@@ -1,0 +1,6 @@
+button{
+    background-color: yellow;
+}
+button:hover{
+    background-color: orangered;
+}
